@@ -18,6 +18,9 @@ jobs:
       - name: Check out source
         uses: actions/checkout@v4
 
+      - name: Install Nintendo 3DS libraries
+        run: dkp-pacman -S --noconfirm 3ds-dev
+
       - name: Build 3DS homebrew
         run: make
 
