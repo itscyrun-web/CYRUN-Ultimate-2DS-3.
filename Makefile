@@ -12,4 +12,4 @@ APP_DESCRIPTION := Dual-screen gaming dashboard
 APP_AUTHOR      := CYRUN
 APP_VERSION     := 1.0.0
 
-include $(DEVKITPRO)/libctru/3ds_rules
+include $(DEVKITARM)/3ds_rules
